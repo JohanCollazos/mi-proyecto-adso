@@ -1,0 +1,21 @@
+info:
+  name: 09 · Publicar contenido
+  type: http
+  seq: 9
+
+http:
+  method: PATCH
+  url: "{{localUrl}}/api/dev/content/6b0f6bbc61ee77afc4def1e2"
+  body:
+    type: json
+    data: |+
+      { "active": true }
+
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true
